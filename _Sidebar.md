@@ -25,7 +25,7 @@ Welcome to the official documentation for
 ---
 
 ## 🔗 Community
-- [Twitter @Consentra_DAO](https://x.com/Consentra_DAO)
+- [Twitter/X](https://x.com/Consentra_DAO)
 - [Telegram](https://t.me/consentra)
 
 ---
