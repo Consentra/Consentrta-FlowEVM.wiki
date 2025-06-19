@@ -81,18 +81,6 @@ Consentra supports multiple voting systems:
 > Daisy votes in favor on behalf of users whose preferences align with environmental priorities.  
 > Final result is recorded on Flow EVM, with 86% voting "Yes".
 
----
-
-## 📎 Related Docs
-- [Smart Contract Architecture](https://github.com/Consentra/Consentrta-FlowEVM/wiki/Smart-Contracts)
-- [AI Agent Control](https://github.com/Consentra/Consentrta-FlowEVM/wiki/AI-Agent-System)
-- [Soulbound Identity System](https://github.com/Consentra/Consentrta-FlowEVM/wiki/Soulbound-NFT-Verification)
-
----
-
-## 🙌 Contribute
-
-This system is evolving. If you’d like to propose improvements or enhancements to DAO logic, feel free to [open an issue](https://github.com/Consentra/Consentrta-FlowEVM/issues) or submit a pull request.
 
 ---
 
